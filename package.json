@@ -1,0 +1,21 @@
+{
+  "name": "nuvora",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "latest",
+    "prisma": "^7.9.1",
+    "turbo": "latest"
+  },
+  "packageManager": "pnpm@8.10.0",
+  "dependencies": {
+    "@prisma/client": "^7.9.1"
+  }
+}
