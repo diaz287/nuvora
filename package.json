@@ -7,14 +7,23 @@
     "lint": "turbo lint",
     "test": "turbo test",
     "typecheck": "turbo typecheck",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:studio": "prisma studio",
+    "db:reset": "prisma migrate reset",
+    "db:format": "prisma format",
+    "test:e2e": "jest --config ./test/jest-e2e.json",
+    "test:e2e:prepare": "pnpm prisma migrate reset --force --skip-seed && pnpm prisma generate",
+    "test:e2e:run": "pnpm test:e2e:prepare && pnpm test:e2e"
   },
   "devDependencies": {
+    "dotenv": "^17.4.2",
     "prettier": "latest",
     "prisma": "^7.9.1",
     "turbo": "latest"
   },
-  "packageManager": "pnpm@8.10.0",
+  "packageManager": "pnpm@11.23.0",
   "dependencies": {
     "@prisma/client": "^7.9.1"
   }

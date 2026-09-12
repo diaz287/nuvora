@@ -1,0 +1,11 @@
+{
+  "files": {
+    "apps/api/.turbo/turbo-lint.log": {
+      "size": 375,
+      "mtime_nanos": 1787397203703608000,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": ["apps/api/.turbo/turbo-lint.log"]
+}

@@ -1,0 +1,2617 @@
+{
+  "files": {
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_server_route-modules_app-page_1dyvuz4._.js": {
+      "size": 3885,
+      "mtime_nanos": 1787396055694619700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000003.sst": {
+      "size": 7198809,
+      "mtime_nanos": 1787396525997799000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/types": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_090pd17._.js.map": {
+      "size": 275312,
+      "mtime_nanos": 1787396055236699800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-server-dom-turbopack_0hm8tn3._.js": {
+      "size": 178097,
+      "mtime_nanos": 1787396055152172400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/types": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/static/media/fef07dbb0973bf53-s.3p2_lha1f2xer.woff2": {
+      "size": 7252,
+      "mtime_nanos": 1787396055638617700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_build_polyfills_polyfill-nomodule.js": {
+      "size": 112594,
+      "mtime_nanos": 1787396055214181100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000001.sst": {
+      "size": 8172817,
+      "mtime_nanos": 1787396525996797100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/interception-route-rewrite-manifest.js": {
+      "size": 48,
+      "mtime_nanos": 1787396971991690400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0tz7grj._.js": {
+      "size": 8026,
+      "mtime_nanos": 1787396971542020300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/app/page_client-reference-manifest.js": {
+      "size": 23075,
+      "mtime_nanos": 1787396055296698200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_0pynxwh._.js.map": {
+      "size": 129465,
+      "mtime_nanos": 1787396055292699500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[externals]__05yr04l._.js": {
+      "size": 4153,
+      "mtime_nanos": 1787396055690622200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js": {
+      "size": 16193,
+      "mtime_nanos": 1787396055318710600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_next-devtools_index_04dlkii.js": {
+      "size": 864271,
+      "mtime_nanos": 1787396055293701900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_1igg3k2._.single.css": {
+      "size": 2498,
+      "mtime_nanos": 1787396055120649600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/next-font-manifest.json": {
+      "size": 94,
+      "mtime_nanos": 1787396917364688900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.segments/_full.segment.rsc": {
+      "size": 5352,
+      "mtime_nanos": 1787396982869756100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page.js.nft.json": {
+      "size": 21954,
+      "mtime_nanos": 1787396971392487700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page_client-reference-manifest.js": {
+      "size": 5805,
+      "mtime_nanos": 1787396971775621800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/react-loadable-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396055324224800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[root-of-the-server]__1do59_p._.js": {
+      "size": 213418,
+      "mtime_nanos": 1787396971394489500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0fy95ld._.js": {
+      "size": 18167,
+      "mtime_nanos": 1787396050238704100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[turbopack]_runtime.js": {
+      "size": 73428,
+      "mtime_nanos": 1787396050243706900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/_events_24284.json": {
+      "size": 215,
+      "mtime_nanos": 1787396909671695800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page/server-reference-manifest.json": {
+      "size": 30,
+      "mtime_nanos": 1787396971779622200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/.rscinfo": {
+      "size": 102,
+      "mtime_nanos": 1787395404631108700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__015p_t0._.js.map": {
+      "size": 13040,
+      "mtime_nanos": 1787396971724090600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_ssgManifest.js": {
+      "size": 80,
+      "mtime_nanos": 1787396982936286300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/index.rsc": {
+      "size": 6847,
+      "mtime_nanos": 1787396982819748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/6306c77e7c8268e4-s.2dbetqa9o8jxf.woff2": {
+      "size": 5892,
+      "mtime_nanos": 1787396971389487400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page/app-paths-manifest.json": {
+      "size": 28,
+      "mtime_nanos": 1787396971684087200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__not-found_page_actions_0iqyci7.js": {
+      "size": 131,
+      "mtime_nanos": 1787396971412488600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page/server-reference-manifest.json": {
+      "size": 30,
+      "mtime_nanos": 1787396971657563200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/development/_ssgManifest.js": {
+      "size": 76,
+      "mtime_nanos": 1787396917347167700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/4fa387ec64143e14-s.2tuy5pz7dlieh.woff2": {
+      "size": 12872,
+      "mtime_nanos": 1787396971594558200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/next-font-manifest.json": {
+      "size": 268,
+      "mtime_nanos": 1787396055103634700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2": {
+      "size": 23108,
+      "mtime_nanos": 1787396971400487900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[root-of-the-server]__0qxha8t._.js": {
+      "size": 8555,
+      "mtime_nanos": 1787396958265467000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/53b9e256198e5412-s.390ncx5urfkfu.woff2": {
+      "size": 7968,
+      "mtime_nanos": 1787396971459498900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2": {
+      "size": 29288,
+      "mtime_nanos": 1787396971575556500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/middleware-manifest.json": {
+      "size": 83,
+      "mtime_nanos": 1787396971972693700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/pages-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396917367688000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/7178b3e590c64307-s.21jp631_3pja2.woff2": {
+      "size": 16540,
+      "mtime_nanos": 1787396971671087000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/types/validator.ts": {
+      "size": 2123,
+      "mtime_nanos": 1787396917569794200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[turbopack]_runtime.js": {
+      "size": 36116,
+      "mtime_nanos": 1787396958265467000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1klll3t._.js.map": {
+      "size": 9593,
+      "mtime_nanos": 1787396971543020800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/7178b3e590c64307-s.21jp631_3pja2.woff2": {
+      "size": 16540,
+      "mtime_nanos": 1787396055157173300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/diagnostics": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/_not-found": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/favicon.ico/route/app-paths-manifest.json": {
+      "size": 54,
+      "mtime_nanos": 1787396971722091500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_09bu0u5._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396055153171500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page.js.nft.json": {
+      "size": 21987,
+      "mtime_nanos": 1787396971648555100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1ek1k3m.js.map": {
+      "size": 3508,
+      "mtime_nanos": 1787396971398488800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/pages/404.html": {
+      "size": 8314,
+      "mtime_nanos": 1787396982870756500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[externals]__05yr04l._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396055124171800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/build/chunks/node_modules__pnpm_1a2z018._.js.map": {
+      "size": 436928,
+      "mtime_nanos": 1787396050238704100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/server-reference-manifest.json": {
+      "size": 30,
+      "mtime_nanos": 1787396055272700300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/trace-build": {
+      "size": 1507,
+      "mtime_nanos": 1787396990381095800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_clientMiddlewareManifest.js": {
+      "size": 96,
+      "mtime_nanos": 1787396971974693100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__global-error_page_actions_1vxuwj7.js": {
+      "size": 134,
+      "mtime_nanos": 1787396971478020700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page/build-manifest.json": {
+      "size": 459,
+      "mtime_nanos": 1787396971689087700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1cfje6r._.js": {
+      "size": 176189,
+      "mtime_nanos": 1787396055140169100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/logs": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/app/page.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396055693618500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico.body": {
+      "size": 25931,
+      "mtime_nanos": 1787396982697205000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/static/media/bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2": {
+      "size": 14712,
+      "mtime_nanos": 1787396971692088200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.turbo/turbo-build.log": {
+      "size": 712,
+      "mtime_nanos": 1787396990471706900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000005.sst": {
+      "size": 3173042,
+      "mtime_nanos": 1787396525965267000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/7d817b4c03b0c5f1-s.1uyisp29ctx0d.woff2": {
+      "size": 7728,
+      "mtime_nanos": 1787396055185169100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0zyp-d5._.js": {
+      "size": 144057,
+      "mtime_nanos": 1787396055307704900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[turbopack]_runtime.js": {
+      "size": 73952,
+      "mtime_nanos": 1787396055700619200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/middleware-manifest.json": {
+      "size": 83,
+      "mtime_nanos": 1787396917349167800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/index.segments/_tree.segment.rsc": {
+      "size": 477,
+      "mtime_nanos": 1787396982813748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-server-dom-turbopack_0hm8tn3._.js.map": {
+      "size": 319593,
+      "mtime_nanos": 1787396055737148600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js": {
+      "size": 1073,
+      "mtime_nanos": 1787396050237702100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1vydcc0.js.map": {
+      "size": 4598,
+      "mtime_nanos": 1787396055207171900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js.map": {
+      "size": 13577,
+      "mtime_nanos": 1787396055724148300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/static/chunks/0zix_@swc_helpers_cjs_0hi-e47._.js": {
+      "size": 2054,
+      "mtime_nanos": 1787396055250700200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/8a480f0b521d4e75-s.1qq4vpdcun5oj.woff2": {
+      "size": 14900,
+      "mtime_nanos": 1787396055122159700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/pages-manifest.json": {
+      "size": 58,
+      "mtime_nanos": 1787396982921285600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396050244705700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/server-reference-manifest.json": {
+      "size": 97,
+      "mtime_nanos": 1787396917337156500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/3uw0tpgwzq8f_.js": {
+      "size": 228892,
+      "mtime_nanos": 1787396971750088100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/middleware-build-manifest.js": {
+      "size": 639,
+      "mtime_nanos": 1787396971981691300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[turbopack]_runtime.js.map": {
+      "size": 127452,
+      "mtime_nanos": 1787396055689617400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_14kur9z._.js.map": {
+      "size": 90035,
+      "mtime_nanos": 1787396055318710600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/page.js": {
+      "size": 836,
+      "mtime_nanos": 1787396971478020700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js": {
+      "size": 2173,
+      "mtime_nanos": 1787396055290701600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/index.segments/__PAGE__.segment.rsc": {
+      "size": 6091,
+      "mtime_nanos": 1787396982814748200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000010.meta": {
+      "size": 75484,
+      "mtime_nanos": 1787396526009807500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app-paths-manifest.json": {
+      "size": 182,
+      "mtime_nanos": 1787396971960164800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/required-server-files.js": {
+      "size": 9854,
+      "mtime_nanos": 1787396979061576800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_08g7q1x._.js": {
+      "size": 19186,
+      "mtime_nanos": 1787396055262700300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-dom_1-winep._.js.map": {
+      "size": 1872644,
+      "mtime_nanos": 1787396055160172400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.html": {
+      "size": 8314,
+      "mtime_nanos": 1787396982870756500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page/next-font-manifest.json": {
+      "size": 94,
+      "mtime_nanos": 1787396971774623300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico/route/build-manifest.json": {
+      "size": 255,
+      "mtime_nanos": 1787396971654566700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/favicon.2vob68tjqpejf.ico": {
+      "size": 25931,
+      "mtime_nanos": 1787396971728087800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/server-reference-manifest.js": {
+      "size": 138,
+      "mtime_nanos": 1787396971958164400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/7d817b4c03b0c5f1-s.1uyisp29ctx0d.woff2": {
+      "size": 7728,
+      "mtime_nanos": 1787396971705089500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/node_modules__pnpm_1a2z018._.js.map": {
+      "size": 435872,
+      "mtime_nanos": 1787396958265467000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[turbopack]_runtime.js.map": {
+      "size": 64230,
+      "mtime_nanos": 1787396958262467700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396050260702400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[root-of-the-server]__0rt9nip._.css": {
+      "size": 18681,
+      "mtime_nanos": 1787396055273701200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[externals]_next_dist_1e1zfvs._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396055823677900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_build_polyfills_polyfill-nomodule.js.map": {
+      "size": 115828,
+      "mtime_nanos": 1787396055296698200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/prerender-manifest.json": {
+      "size": 3472,
+      "mtime_nanos": 1787396982933284600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.meta": {
+      "size": 517,
+      "mtime_nanos": 1787396982870756500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_14kur9z._.js": {
+      "size": 78221,
+      "mtime_nanos": 1787396055326228100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0zix_@swc_helpers_cjs__interop_require_default_cjs_0it8fp5._.js": {
+      "size": 193,
+      "mtime_nanos": 1787396971528020900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0tz7grj._.js.map": {
+      "size": 15851,
+      "mtime_nanos": 1787396971399486800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__global-error_page_actions_1vxuwj7.js.map": {
+      "size": 51,
+      "mtime_nanos": 1787396971681086000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js.map": {
+      "size": 12716,
+      "mtime_nanos": 1787396971731085000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/apps_web__next-internal_server_app_favicon_ico_route_actions_0u51f7q.js.map": {
+      "size": 51,
+      "mtime_nanos": 1787396971508020600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_1mojsay._.js.map": {
+      "size": 27581,
+      "mtime_nanos": 1787396055297700100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_1mojsay._.js": {
+      "size": 15615,
+      "mtime_nanos": 1787396055291700500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/diagnostics/build-diagnostics.json": {
+      "size": 93,
+      "mtime_nanos": 1787396981147757900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page.js": {
+      "size": 771,
+      "mtime_nanos": 1787396971565032600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1e4v_iy._.js.map": {
+      "size": 3496,
+      "mtime_nanos": 1787396971683085300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396971767609000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/turbopack-41ki4nszvxvsg.js": {
+      "size": 9687,
+      "mtime_nanos": 1787396971429487500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396958261452300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/next-devtools-config.json": {
+      "size": 2,
+      "mtime_nanos": 1787396058890661700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000009.meta": {
+      "size": 75323,
+      "mtime_nanos": 1787396526008796500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[root-of-the-server]__0qxha8t._.js.map": {
+      "size": 10117,
+      "mtime_nanos": 1787396958264467900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/fallback-build-manifest.json": {
+      "size": 336,
+      "mtime_nanos": 1787396917357690800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/build-manifest.json": {
+      "size": 1674,
+      "mtime_nanos": 1787396055375225500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js.map": {
+      "size": 822,
+      "mtime_nanos": 1787396055159171000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_next-devtools_index_04dlkii.js.map": {
+      "size": 2966500,
+      "mtime_nanos": 1787396055639618800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1q9jeo1._.js": {
+      "size": 1574,
+      "mtime_nanos": 1787396971455498800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js.map": {
+      "size": 51,
+      "mtime_nanos": 1787396971391489000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/5ce348bf30bf5439-s.31988l_ccedte.woff2": {
+      "size": 6204,
+      "mtime_nanos": 1787396055272700300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js": {
+      "size": 6527,
+      "mtime_nanos": 1787396971607555800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/chunks/ssr/0zix_@swc_helpers_cjs__interop_require_default_cjs_0it8fp5._.js.map": {
+      "size": 556,
+      "mtime_nanos": 1787396971683085300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_02elhpm._.js.map": {
+      "size": 94121,
+      "mtime_nanos": 1787396971709085700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0bjen-a._.js.map": {
+      "size": 83938,
+      "mtime_nanos": 1787396971800622000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js": {
+      "size": 1073,
+      "mtime_nanos": 1787396958265467000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/apps_web_1anvha4._.js": {
+      "size": 778,
+      "mtime_nanos": 1787396055117653800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1ek1k3m.js": {
+      "size": 436,
+      "mtime_nanos": 1787396971391489000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__not-found_page_actions_0iqyci7.js.map": {
+      "size": 51,
+      "mtime_nanos": 1787396971390490500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2": {
+      "size": 23108,
+      "mtime_nanos": 1787396055243700500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_buildManifest.js": {
+      "size": 219,
+      "mtime_nanos": 1787396971965165400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/prerender-manifest.json": {
+      "size": 354,
+      "mtime_nanos": 1787396917380691900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/trace": {
+      "size": 5991,
+      "mtime_nanos": 1787396990378351900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.meta": {
+      "size": 421,
+      "mtime_nanos": 1787396982813748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0a798uw._.js.map": {
+      "size": 1351698,
+      "mtime_nanos": 1787396971507021700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/favicon.2vob68tjqpejf.ico": {
+      "size": 25931,
+      "mtime_nanos": 1787396055123173400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__1c63qts._.js.map": {
+      "size": 4623,
+      "mtime_nanos": 1787396055107656600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/next-minimal-server.js.nft.json": {
+      "size": 16315,
+      "mtime_nanos": 1787396971702088400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page/react-loadable-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396971695086400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico/route.js": {
+      "size": 329,
+      "mtime_nanos": 1787396971697087600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page/server-reference-manifest.json": {
+      "size": 30,
+      "mtime_nanos": 1787396971689087700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/3dv5l8w2qdohm.js": {
+      "size": 14352,
+      "mtime_nanos": 1787396971603556100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/types/root-params.d.ts": {
+      "size": 101,
+      "mtime_nanos": 1787396954596533200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_client_0_xf6s6._.js.map": {
+      "size": 1312693,
+      "mtime_nanos": 1787396055183171600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/app-path-routes-manifest.json": {
+      "size": 138,
+      "mtime_nanos": 1787396979064587100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/server-reference-manifest.json": {
+      "size": 97,
+      "mtime_nanos": 1787396971956164700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/types/routes.d.ts": {
+      "size": 1397,
+      "mtime_nanos": 1787396954586533400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page.js": {
+      "size": 559,
+      "mtime_nanos": 1787396971444487300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__0mytecd._.js.map": {
+      "size": 4793,
+      "mtime_nanos": 1787396055296698200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0zyp-d5._.js.map": {
+      "size": 181420,
+      "mtime_nanos": 1787396055181172200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/functions-config-manifest.json": {
+      "size": 37,
+      "mtime_nanos": 1787396981134756000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000011.meta": {
+      "size": 75323,
+      "mtime_nanos": 1787396526008796500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build-manifest.json": {
+      "size": 336,
+      "mtime_nanos": 1787396917352676800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/apps_web_src_app_globals_css_1igg3k2._.single.css.map": {
+      "size": 15693,
+      "mtime_nanos": 1787396055637620000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js.map": {
+      "size": 841,
+      "mtime_nanos": 1787396055256700100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_0pynxwh._.js": {
+      "size": 100108,
+      "mtime_nanos": 1787396055721626300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/favicon.ico/route": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/index.meta": {
+      "size": 362,
+      "mtime_nanos": 1787396982819748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/53b9e256198e5412-s.390ncx5urfkfu.woff2": {
+      "size": 7968,
+      "mtime_nanos": 1787396055104636300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/_events_22600.json": {
+      "size": 216,
+      "mtime_nanos": 1787396869534375300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[root-of-the-server]__0rt9nip._.css.map": {
+      "size": 22465,
+      "mtime_nanos": 1787396055270700200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_11r2jkv._.js": {
+      "size": 347589,
+      "mtime_nanos": 1787396055723137600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page_client-reference-manifest.js": {
+      "size": 4688,
+      "mtime_nanos": 1787396971523022600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js": {
+      "size": 120,
+      "mtime_nanos": 1787396971710089600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/types/validator.ts": {
+      "size": 2111,
+      "mtime_nanos": 1787396954591535100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__1c63qts._.js": {
+      "size": 16563,
+      "mtime_nanos": 1787396055290701600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/package.json": {
+      "size": 20,
+      "mtime_nanos": 1787396050238704100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000007.sst": {
+      "size": 52,
+      "mtime_nanos": 1787396526007797800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/LOG": {
+      "size": 1433,
+      "mtime_nanos": 1787396526079361900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/package.json": {
+      "size": 24,
+      "mtime_nanos": 1787396917328145600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000008.meta": {
+      "size": 640,
+      "mtime_nanos": 1787396526008796500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/next-font-manifest.js": {
+      "size": 135,
+      "mtime_nanos": 1787396917366687300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_compiled_10jtqa3._.js": {
+      "size": 261900,
+      "mtime_nanos": 1787396055104636300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page/app-paths-manifest.json": {
+      "size": 50,
+      "mtime_nanos": 1787396971781622700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[turbopack]_runtime.js": {
+      "size": 32200,
+      "mtime_nanos": 1787396971437490200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0vjgj5s._.js": {
+      "size": 3158,
+      "mtime_nanos": 1787396971652563700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/node_modules__pnpm_1a2z018._.js": {
+      "size": 279736,
+      "mtime_nanos": 1787396050267704200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[turbopack]_runtime.js": {
+      "size": 32210,
+      "mtime_nanos": 1787396971606555900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/turbopack": {
+      "size": 0,
+      "mtime_nanos": 1787396955687492300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/trace": {
+      "size": 3000,
+      "mtime_nanos": 1787396526097362200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/apps_web_18ep8wg._.js.map": {
+      "size": 176965,
+      "mtime_nanos": 1787396055628617900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js": {
+      "size": 650,
+      "mtime_nanos": 1787396971749086500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app-paths-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396917341172500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[root-of-the-server]__0fy95ld._.js": {
+      "size": 17831,
+      "mtime_nanos": 1787396958266485800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js.map": {
+      "size": 154,
+      "mtime_nanos": 1787396055765149600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000002.sst": {
+      "size": 6581959,
+      "mtime_nanos": 1787396525991801200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0e6-h8l._.js.map": {
+      "size": 303529,
+      "mtime_nanos": 1787396055269700600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/types/root-params.d.ts": {
+      "size": 101,
+      "mtime_nanos": 1787396917576793400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.html": {
+      "size": 9133,
+      "mtime_nanos": 1787396982813748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_client_1pzrdqx._.js.map": {
+      "size": 1062425,
+      "mtime_nanos": 1787396055343225800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_lib_0yw6j_q._.js": {
+      "size": 304696,
+      "mtime_nanos": 1787396055295700700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_0l_bmwl._.js.map": {
+      "size": 201752,
+      "mtime_nanos": 1787396055110650700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/development/_clientMiddlewareManifest.js": {
+      "size": 96,
+      "mtime_nanos": 1787396917351169500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[externals]__0l8ei7u._.js.map": {
+      "size": 51,
+      "mtime_nanos": 1787396971594558200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/8a480f0b521d4e75-s.1qq4vpdcun5oj.woff2": {
+      "size": 14900,
+      "mtime_nanos": 1787396971508020600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.segments/__PAGE__.segment.rsc": {
+      "size": 4649,
+      "mtime_nanos": 1787396982807746200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/39gaygug5lv_6.js": {
+      "size": 22223,
+      "mtime_nanos": 1787396971410489500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page/next-font-manifest.json": {
+      "size": 279,
+      "mtime_nanos": 1787396971488021700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0qxha8t._.js": {
+      "size": 8555,
+      "mtime_nanos": 1787396050243706900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/turbopack-apps_web_18ep8wg._.js": {
+      "size": 105503,
+      "mtime_nanos": 1787396055120649600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/apps_web_219uq1s._.js": {
+      "size": 349,
+      "mtime_nanos": 1787396055319708000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico/route.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396971543020800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396958263469000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/_events_19560.json": {
+      "size": 215,
+      "mtime_nanos": 1787396935955436800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_client_0_xf6s6._.js": {
+      "size": 962435,
+      "mtime_nanos": 1787396055197170400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.segments/_tree.segment.rsc": {
+      "size": 195,
+      "mtime_nanos": 1787396982807746200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_server_route-modules_app-page_1dyvuz4._.js.map": {
+      "size": 5205,
+      "mtime_nanos": 1787396055256700100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/server-reference-manifest.js": {
+      "size": 138,
+      "mtime_nanos": 1787396917339172000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/BUILD_ID": {
+      "size": 21,
+      "mtime_nanos": 1787396981137757900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/_global-error/page.js.nft.json": {
+      "size": 21599,
+      "mtime_nanos": 1787396971390490500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.rsc": {
+      "size": 4945,
+      "mtime_nanos": 1787396982808747600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1q9jeo1._.js.map": {
+      "size": 3214,
+      "mtime_nanos": 1787396971482021400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js": {
+      "size": 711,
+      "mtime_nanos": 1787396050238704100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/static/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/pages": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/logs/next-development.log": {
+      "size": 74,
+      "mtime_nanos": 1787396918140000600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/index.segments": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/routes-manifest.json": {
+      "size": 308,
+      "mtime_nanos": 1787396917379690100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/interception-route-rewrite-manifest.js": {
+      "size": 48,
+      "mtime_nanos": 1787396917361687700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page_client-reference-manifest.js": {
+      "size": 4963,
+      "mtime_nanos": 1787396971799621200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/export-marker.json": {
+      "size": 111,
+      "mtime_nanos": 1787396982940283500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/3ofc5ephzpd5n.js": {
+      "size": 15540,
+      "mtime_nanos": 1787396971707088800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1xvh0jf._.js": {
+      "size": 147895,
+      "mtime_nanos": 1787396055637620000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_0l_bmwl._.js": {
+      "size": 149449,
+      "mtime_nanos": 1787396055265703200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/next-font-manifest.js": {
+      "size": 514,
+      "mtime_nanos": 1787396971996691600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build-manifest.json": {
+      "size": 607,
+      "mtime_nanos": 1787396971979690000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/development": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/_not-found/page/build-manifest.json": {
+      "size": 459,
+      "mtime_nanos": 1787396971576559400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page/react-loadable-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396971391489000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js": {
+      "size": 2145,
+      "mtime_nanos": 1787396055230698600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396971533020900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/apps_web_src_app_globals_css_1igg3k2._.single.css": {
+      "size": 14247,
+      "mtime_nanos": 1787396055317707800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0e6-h8l._.js": {
+      "size": 350688,
+      "mtime_nanos": 1787396055160172400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1klll3t._.js": {
+      "size": 4536,
+      "mtime_nanos": 1787396971619555200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_lib_0yw6j_q._.js.map": {
+      "size": 262097,
+      "mtime_nanos": 1787396055693618500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__015p_t0._.js": {
+      "size": 8354,
+      "mtime_nanos": 1787396971576559400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/client-components-ssr.js": {
+      "size": 0,
+      "mtime_nanos": 1787396055311704000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/diagnostics/route-bundle-stats.json": {
+      "size": 781,
+      "mtime_nanos": 1787396982957285000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/5ce348bf30bf5439-s.31988l_ccedte.woff2": {
+      "size": 6204,
+      "mtime_nanos": 1787396971561031400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0_jv9k9._.js": {
+      "size": 52937,
+      "mtime_nanos": 1787396971774623300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1vydcc0.js": {
+      "size": 4316,
+      "mtime_nanos": 1787396055266700200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_1igg3k2._.single.css.map": {
+      "size": 3158,
+      "mtime_nanos": 1787396055252700000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_02elhpm._.js": {
+      "size": 15841,
+      "mtime_nanos": 1787396971786622400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/next-server.js.nft.json": {
+      "size": 182963,
+      "mtime_nanos": 1787396971550021000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.segments/_not-found": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/app/favicon.ico/route.js.nft.json": {
+      "size": 21198,
+      "mtime_nanos": 1787396971430486200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1xvh0jf._.js.map": {
+      "size": 175569,
+      "mtime_nanos": 1787396055157173300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-dom_1-winep._.js": {
+      "size": 1064760,
+      "mtime_nanos": 1787396055153171500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[externals]__0l8ei7u._.js": {
+      "size": 1426,
+      "mtime_nanos": 1787396971454497600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[externals]_next_dist_1e1zfvs._.js": {
+      "size": 2861,
+      "mtime_nanos": 1787396055308705700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1cfje6r._.js.map": {
+      "size": 226516,
+      "mtime_nanos": 1787396055268699200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/0zix_@swc_helpers_cjs_0hi-e47._.js.map": {
+      "size": 3518,
+      "mtime_nanos": 1787396055287699300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page/app-paths-manifest.json": {
+      "size": 56,
+      "mtime_nanos": 1787396971677085200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_08g7q1x._.js.map": {
+      "size": 30178,
+      "mtime_nanos": 1787396055259700700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/development/_buildManifest.js": {
+      "size": 219,
+      "mtime_nanos": 1787396917345169800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_client_1pzrdqx._.js": {
+      "size": 1052299,
+      "mtime_nanos": 1787396055120649600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/types/routes.d.ts": {
+      "size": 1397,
+      "mtime_nanos": 1787396917566791200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000004.sst": {
+      "size": 8580050,
+      "mtime_nanos": 1787396526006801800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/6306c77e7c8268e4-s.2dbetqa9o8jxf.woff2": {
+      "size": 5892,
+      "mtime_nanos": 1787396055288701600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.segments/_full.segment.rsc": {
+      "size": 4945,
+      "mtime_nanos": 1787396982807746200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[turbopack]_runtime.js.map": {
+      "size": 127451,
+      "mtime_nanos": 1787396050243706900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js": {
+      "size": 268,
+      "mtime_nanos": 1787396055247699900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000006.sst": {
+      "size": 744273,
+      "mtime_nanos": 1787396525949256600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/node_modules__pnpm_1a2z018._.js": {
+      "size": 277743,
+      "mtime_nanos": 1787396958269467200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/images-manifest.json": {
+      "size": 1193,
+      "mtime_nanos": 1787396982939285100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0fy95ld._.js.map": {
+      "size": 26570,
+      "mtime_nanos": 1787396050235703200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/_events_13492.json": {
+      "size": 216,
+      "mtime_nanos": 1787396739055978900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/index.html": {
+      "size": 11853,
+      "mtime_nanos": 1787396982819748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_1igg3k2._.single.css": {
+      "size": 2161,
+      "mtime_nanos": 1787396055268699200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/apps_web__next-internal_server_app_favicon_ico_route_actions_0u51f7q.js": {
+      "size": 133,
+      "mtime_nanos": 1787396971469021100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0_jv9k9._.js.map": {
+      "size": 1004916,
+      "mtime_nanos": 1787396971438491600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc": {
+      "size": 4458,
+      "mtime_nanos": 1787396982891288000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[root-of-the-server]__1do59_p._.js.map": {
+      "size": 911540,
+      "mtime_nanos": 1787396971713089400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0fr65m3._.js.map": {
+      "size": 137354,
+      "mtime_nanos": 1787396971647556500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_1igg3k2._.single.css.map": {
+      "size": 3720,
+      "mtime_nanos": 1787396055291700500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js.map": {
+      "size": 4677,
+      "mtime_nanos": 1787396971726087400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js.map": {
+      "size": 764,
+      "mtime_nanos": 1787396971469021100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/pages/500.html": {
+      "size": 9133,
+      "mtime_nanos": 1787396982813748600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_0yym1rt._.js": {
+      "size": 944000,
+      "mtime_nanos": 1787396055699621500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/middleware-build-manifest.js": {
+      "size": 368,
+      "mtime_nanos": 1787396917354692600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/4fa387ec64143e14-s.2tuy5pz7dlieh.woff2": {
+      "size": 12872,
+      "mtime_nanos": 1787396055295700700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page/react-loadable-manifest.json": {
+      "size": 2,
+      "mtime_nanos": 1787396971593554800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2": {
+      "size": 29288,
+      "mtime_nanos": 1787396055325226700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page/build-manifest.json": {
+      "size": 459,
+      "mtime_nanos": 1787396971413487700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js": {
+      "size": 2518,
+      "mtime_nanos": 1787396971470020100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js": {
+      "size": 662,
+      "mtime_nanos": 1787396971773621100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1e4v_iy._.js": {
+      "size": 1077,
+      "mtime_nanos": 1787396971598556300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/[turbopack]_runtime.js.map": {
+      "size": 55280,
+      "mtime_nanos": 1787396971783622100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/1013eeqfcvi8h.css": {
+      "size": 14684,
+      "mtime_nanos": 1787396971723087600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js.map": {
+      "size": 5124,
+      "mtime_nanos": 1787396055273701200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/prefetch-hints.json": {
+      "size": 491,
+      "mtime_nanos": 1787396982934282100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page/app-paths-manifest.json": {
+      "size": 28,
+      "mtime_nanos": 1787396055361223700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0bjen-a._.js": {
+      "size": 16164,
+      "mtime_nanos": 1787396971553031800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_compiled_10jtqa3._.js.map": {
+      "size": 435635,
+      "mtime_nanos": 1787396055211181900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/favicon.ico.meta": {
+      "size": 211,
+      "mtime_nanos": 1787396982697205000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error.segments": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/required-server-files.json": {
+      "size": 9825,
+      "mtime_nanos": 1787396979060574700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/types/cache-life.d.ts": {
+      "size": 5905,
+      "mtime_nanos": 1787396954594533300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/media/bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2": {
+      "size": 14712,
+      "mtime_nanos": 1787396055102625400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/page/next-font-manifest.json": {
+      "size": 268,
+      "mtime_nanos": 1787396971469021100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/0cz1d0mv5g_q7.js": {
+      "size": 112594,
+      "mtime_nanos": 1787396971654566700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js": {
+      "size": 7235,
+      "mtime_nanos": 1787396055377224100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/app/page.js": {
+      "size": 4242,
+      "mtime_nanos": 1787396055295700700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_0yym1rt._.js.map": {
+      "size": 983639,
+      "mtime_nanos": 1787396055124171800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/package.json": {
+      "size": 20,
+      "mtime_nanos": 1787396958259938400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_11r2jkv._.js.map": {
+      "size": 334484,
+      "mtime_nanos": 1787396055712630000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found/page": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/static": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/CURRENT": {
+      "size": 72,
+      "mtime_nanos": 1787396526071824300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0vjgj5s._.js.map": {
+      "size": 7688,
+      "mtime_nanos": 1787396971459498900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_09bu0u5._.js": {
+      "size": 594,
+      "mtime_nanos": 1787396055297700100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/package.json": {
+      "size": 20,
+      "mtime_nanos": 1787396955692494700,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.rsc": {
+      "size": 5352,
+      "mtime_nanos": 1787396982870756500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.segments/_tree.segment.rsc": {
+      "size": 327,
+      "mtime_nanos": 1787396982865756200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/cache": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/diagnostics/framework.json": {
+      "size": 37,
+      "mtime_nanos": 1787396954652544200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/index.segments/_full.segment.rsc": {
+      "size": 6847,
+      "mtime_nanos": 1787396982814748200,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/media/fef07dbb0973bf53-s.3p2_lha1f2xer.woff2": {
+      "size": 7252,
+      "mtime_nanos": 1787396971534020500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_090pd17._.js": {
+      "size": 180980,
+      "mtime_nanos": 1787396055124171800,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js": {
+      "size": 711,
+      "mtime_nanos": 1787396958264467900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/types/cache-life.d.ts": {
+      "size": 5905,
+      "mtime_nanos": 1787396917571793300,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_global-error/page.js.map": {
+      "size": 53,
+      "mtime_nanos": 1787396971391489000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/app/_not-found.segments": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/build": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0qxha8t._.js.map": {
+      "size": 10117,
+      "mtime_nanos": 1787396050261703400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0a798uw._.js": {
+      "size": 218411,
+      "mtime_nanos": 1787396971603556100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/build/chunks/[root-of-the-server]__0fy95ld._.js.map": {
+      "size": 26429,
+      "mtime_nanos": 1787396958263469000,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/[turbopack]_runtime.js.map": {
+      "size": 55280,
+      "mtime_nanos": 1787396971567033500,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js.map": {
+      "size": 745,
+      "mtime_nanos": 1787396971651553900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__0mytecd._.js": {
+      "size": 7076,
+      "mtime_nanos": 1787396055297700100,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/routes-manifest.json": {
+      "size": 1723,
+      "mtime_nanos": 1787396982922284600,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/dev/build/chunks": {
+      "size": 0,
+      "mtime_nanos": 0,
+      "mode": 0,
+      "is_dir": true
+    },
+    "apps/web/.next/server/next-font-manifest.json": {
+      "size": 452,
+      "mtime_nanos": 1787396971995690900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/static/chunks/3koceji3k3zuu.js": {
+      "size": 177933,
+      "mtime_nanos": 1787396971541018900,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0fr65m3._.js": {
+      "size": 24999,
+      "mtime_nanos": 1787396971443487400,
+      "mode": 420,
+      "is_dir": false
+    },
+    "apps/web/.next/fallback-build-manifest.json": {
+      "size": 366,
+      "mtime_nanos": 1787396971984691900,
+      "mode": 420,
+      "is_dir": false
+    }
+  },
+  "order": [
+    "apps/web/.next",
+    "apps/web/.next/BUILD_ID",
+    "apps/web/.next/app-path-routes-manifest.json",
+    "apps/web/.next/build",
+    "apps/web/.next/build/chunks",
+    "apps/web/.next/build/chunks/[root-of-the-server]__0fy95ld._.js",
+    "apps/web/.next/build/chunks/[root-of-the-server]__0fy95ld._.js.map",
+    "apps/web/.next/build/chunks/[root-of-the-server]__0qxha8t._.js",
+    "apps/web/.next/build/chunks/[root-of-the-server]__0qxha8t._.js.map",
+    "apps/web/.next/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js",
+    "apps/web/.next/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js.map",
+    "apps/web/.next/build/chunks/[turbopack]_runtime.js",
+    "apps/web/.next/build/chunks/[turbopack]_runtime.js.map",
+    "apps/web/.next/build/chunks/node_modules__pnpm_1a2z018._.js",
+    "apps/web/.next/build/chunks/node_modules__pnpm_1a2z018._.js.map",
+    "apps/web/.next/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js",
+    "apps/web/.next/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js.map",
+    "apps/web/.next/build/package.json",
+    "apps/web/.next/build-manifest.json",
+    "apps/web/.next/dev",
+    "apps/web/.next/dev/_events_13492.json",
+    "apps/web/.next/dev/_events_19560.json",
+    "apps/web/.next/dev/_events_22600.json",
+    "apps/web/.next/dev/_events_24284.json",
+    "apps/web/.next/dev/build",
+    "apps/web/.next/dev/build/chunks",
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0fy95ld._.js",
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0fy95ld._.js.map",
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0qxha8t._.js",
+    "apps/web/.next/dev/build/chunks/[root-of-the-server]__0qxha8t._.js.map",
+    "apps/web/.next/dev/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js",
+    "apps/web/.next/dev/build/chunks/[turbopack-node]_transforms_postcss_ts_0qvpjn4._.js.map",
+    "apps/web/.next/dev/build/chunks/[turbopack]_runtime.js",
+    "apps/web/.next/dev/build/chunks/[turbopack]_runtime.js.map",
+    "apps/web/.next/dev/build/chunks/node_modules__pnpm_1a2z018._.js",
+    "apps/web/.next/dev/build/chunks/node_modules__pnpm_1a2z018._.js.map",
+    "apps/web/.next/dev/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js",
+    "apps/web/.next/dev/build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_16rwn4f._.js.map",
+    "apps/web/.next/dev/build/package.json",
+    "apps/web/.next/dev/build-manifest.json",
+    "apps/web/.next/dev/cache",
+    "apps/web/.next/dev/cache/.rscinfo",
+    "apps/web/.next/dev/cache/next-devtools-config.json",
+    "apps/web/.next/dev/cache/turbopack",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000001.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000002.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000003.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000004.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000005.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000006.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000007.sst",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000008.meta",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000009.meta",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000010.meta",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/00000011.meta",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/CURRENT",
+    "apps/web/.next/dev/cache/turbopack/v16.3.2-d0ac8828/LOG",
+    "apps/web/.next/dev/fallback-build-manifest.json",
+    "apps/web/.next/dev/logs",
+    "apps/web/.next/dev/logs/next-development.log",
+    "apps/web/.next/dev/package.json",
+    "apps/web/.next/dev/prerender-manifest.json",
+    "apps/web/.next/dev/routes-manifest.json",
+    "apps/web/.next/dev/server",
+    "apps/web/.next/dev/server/app",
+    "apps/web/.next/dev/server/app/page",
+    "apps/web/.next/dev/server/app/page/app-paths-manifest.json",
+    "apps/web/.next/dev/server/app/page/build-manifest.json",
+    "apps/web/.next/dev/server/app/page/client-components-ssr.js",
+    "apps/web/.next/dev/server/app/page/next-font-manifest.json",
+    "apps/web/.next/dev/server/app/page/react-loadable-manifest.json",
+    "apps/web/.next/dev/server/app/page/server-reference-manifest.json",
+    "apps/web/.next/dev/server/app/page.js",
+    "apps/web/.next/dev/server/app/page.js.map",
+    "apps/web/.next/dev/server/app/page_client-reference-manifest.js",
+    "apps/web/.next/dev/server/app-paths-manifest.json",
+    "apps/web/.next/dev/server/chunks",
+    "apps/web/.next/dev/server/chunks/ssr",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_08g7q1x._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_08g7q1x._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1vydcc0.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1vydcc0.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_compiled_10jtqa3._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_compiled_10jtqa3._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_090pd17._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_090pd17._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_0pynxwh._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_0pynxwh._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_client_1pzrdqx._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_client_1pzrdqx._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_lib_0yw6j_q._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_lib_0yw6j_q._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_0yym1rt._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_0yym1rt._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_11r2jkv._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_esm_server_11r2jkv._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_server_route-modules_app-page_1dyvuz4._.js",
+    "apps/web/.next/dev/server/chunks/ssr/0ey0_next_dist_server_route-modules_app-page_1dyvuz4._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/[externals]__05yr04l._.js",
+    "apps/web/.next/dev/server/chunks/ssr/[externals]__05yr04l._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/[externals]_next_dist_1e1zfvs._.js",
+    "apps/web/.next/dev/server/chunks/ssr/[externals]_next_dist_1e1zfvs._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__0mytecd._.js",
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__0mytecd._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__1c63qts._.js",
+    "apps/web/.next/dev/server/chunks/ssr/[root-of-the-server]__1c63qts._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/[turbopack]_runtime.js",
+    "apps/web/.next/dev/server/chunks/ssr/[turbopack]_runtime.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js",
+    "apps/web/.next/dev/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0e6-h8l._.js",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0e6-h8l._.js.map",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0zyp-d5._.js",
+    "apps/web/.next/dev/server/chunks/ssr/node_modules__pnpm_0zyp-d5._.js.map",
+    "apps/web/.next/dev/server/interception-route-rewrite-manifest.js",
+    "apps/web/.next/dev/server/middleware-build-manifest.js",
+    "apps/web/.next/dev/server/middleware-manifest.json",
+    "apps/web/.next/dev/server/next-font-manifest.js",
+    "apps/web/.next/dev/server/next-font-manifest.json",
+    "apps/web/.next/dev/server/pages-manifest.json",
+    "apps/web/.next/dev/server/server-reference-manifest.js",
+    "apps/web/.next/dev/server/server-reference-manifest.json",
+    "apps/web/.next/dev/static",
+    "apps/web/.next/dev/static/chunks",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_14kur9z._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_14kur9z._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1cfje6r._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1cfje6r._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1xvh0jf._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_1xvh0jf._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_build_polyfills_polyfill-nomodule.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_build_polyfills_polyfill-nomodule.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_client_0_xf6s6._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_client_0_xf6s6._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_0l_bmwl._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_0l_bmwl._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_next-devtools_index_04dlkii.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_next-devtools_index_04dlkii.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-dom_1-winep._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-dom_1-winep._.js.map",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-server-dom-turbopack_0hm8tn3._.js",
+    "apps/web/.next/dev/static/chunks/0ey0_next_dist_compiled_react-server-dom-turbopack_0hm8tn3._.js.map",
+    "apps/web/.next/dev/static/chunks/0zix_@swc_helpers_cjs_0hi-e47._.js",
+    "apps/web/.next/dev/static/chunks/0zix_@swc_helpers_cjs_0hi-e47._.js.map",
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_1igg3k2._.single.css",
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_a71539c9_module_css_1igg3k2._.single.css.map",
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_1igg3k2._.single.css",
+    "apps/web/.next/dev/static/chunks/[next]_internal_font_google_geist_mono_8d43a2aa_module_css_1igg3k2._.single.css.map",
+    "apps/web/.next/dev/static/chunks/[root-of-the-server]__0rt9nip._.css",
+    "apps/web/.next/dev/static/chunks/[root-of-the-server]__0rt9nip._.css.map",
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_09bu0u5._.js",
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_09bu0u5._.js.map",
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_1mojsay._.js",
+    "apps/web/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_1mojsay._.js.map",
+    "apps/web/.next/dev/static/chunks/apps_web_18ep8wg._.js.map",
+    "apps/web/.next/dev/static/chunks/apps_web_1anvha4._.js",
+    "apps/web/.next/dev/static/chunks/apps_web_219uq1s._.js",
+    "apps/web/.next/dev/static/chunks/apps_web_src_app_globals_css_1igg3k2._.single.css",
+    "apps/web/.next/dev/static/chunks/apps_web_src_app_globals_css_1igg3k2._.single.css.map",
+    "apps/web/.next/dev/static/chunks/turbopack-apps_web_18ep8wg._.js",
+    "apps/web/.next/dev/static/development",
+    "apps/web/.next/dev/static/development/_buildManifest.js",
+    "apps/web/.next/dev/static/development/_clientMiddlewareManifest.js",
+    "apps/web/.next/dev/static/development/_ssgManifest.js",
+    "apps/web/.next/dev/static/media",
+    "apps/web/.next/dev/static/media/4fa387ec64143e14-s.2tuy5pz7dlieh.woff2",
+    "apps/web/.next/dev/static/media/53b9e256198e5412-s.390ncx5urfkfu.woff2",
+    "apps/web/.next/dev/static/media/5ce348bf30bf5439-s.31988l_ccedte.woff2",
+    "apps/web/.next/dev/static/media/6306c77e7c8268e4-s.2dbetqa9o8jxf.woff2",
+    "apps/web/.next/dev/static/media/7178b3e590c64307-s.21jp631_3pja2.woff2",
+    "apps/web/.next/dev/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+    "apps/web/.next/dev/static/media/7d817b4c03b0c5f1-s.1uyisp29ctx0d.woff2",
+    "apps/web/.next/dev/static/media/8a480f0b521d4e75-s.1qq4vpdcun5oj.woff2",
+    "apps/web/.next/dev/static/media/bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+    "apps/web/.next/dev/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+    "apps/web/.next/dev/static/media/favicon.2vob68tjqpejf.ico",
+    "apps/web/.next/dev/static/media/fef07dbb0973bf53-s.3p2_lha1f2xer.woff2",
+    "apps/web/.next/dev/trace",
+    "apps/web/.next/dev/types",
+    "apps/web/.next/dev/types/cache-life.d.ts",
+    "apps/web/.next/dev/types/root-params.d.ts",
+    "apps/web/.next/dev/types/routes.d.ts",
+    "apps/web/.next/dev/types/validator.ts",
+    "apps/web/.next/diagnostics",
+    "apps/web/.next/diagnostics/build-diagnostics.json",
+    "apps/web/.next/diagnostics/framework.json",
+    "apps/web/.next/diagnostics/route-bundle-stats.json",
+    "apps/web/.next/export-marker.json",
+    "apps/web/.next/fallback-build-manifest.json",
+    "apps/web/.next/images-manifest.json",
+    "apps/web/.next/next-minimal-server.js.nft.json",
+    "apps/web/.next/next-server.js.nft.json",
+    "apps/web/.next/package.json",
+    "apps/web/.next/prerender-manifest.json",
+    "apps/web/.next/required-server-files.js",
+    "apps/web/.next/required-server-files.json",
+    "apps/web/.next/routes-manifest.json",
+    "apps/web/.next/server",
+    "apps/web/.next/server/app",
+    "apps/web/.next/server/app/_global-error",
+    "apps/web/.next/server/app/_global-error/page",
+    "apps/web/.next/server/app/_global-error/page/app-paths-manifest.json",
+    "apps/web/.next/server/app/_global-error/page/build-manifest.json",
+    "apps/web/.next/server/app/_global-error/page/next-font-manifest.json",
+    "apps/web/.next/server/app/_global-error/page/react-loadable-manifest.json",
+    "apps/web/.next/server/app/_global-error/page/server-reference-manifest.json",
+    "apps/web/.next/server/app/_global-error/page.js",
+    "apps/web/.next/server/app/_global-error/page.js.map",
+    "apps/web/.next/server/app/_global-error/page.js.nft.json",
+    "apps/web/.next/server/app/_global-error/page_client-reference-manifest.js",
+    "apps/web/.next/server/app/_global-error.html",
+    "apps/web/.next/server/app/_global-error.meta",
+    "apps/web/.next/server/app/_global-error.rsc",
+    "apps/web/.next/server/app/_global-error.segments",
+    "apps/web/.next/server/app/_global-error.segments/__PAGE__.segment.rsc",
+    "apps/web/.next/server/app/_global-error.segments/_full.segment.rsc",
+    "apps/web/.next/server/app/_global-error.segments/_tree.segment.rsc",
+    "apps/web/.next/server/app/_not-found",
+    "apps/web/.next/server/app/_not-found/page",
+    "apps/web/.next/server/app/_not-found/page/app-paths-manifest.json",
+    "apps/web/.next/server/app/_not-found/page/build-manifest.json",
+    "apps/web/.next/server/app/_not-found/page/next-font-manifest.json",
+    "apps/web/.next/server/app/_not-found/page/react-loadable-manifest.json",
+    "apps/web/.next/server/app/_not-found/page/server-reference-manifest.json",
+    "apps/web/.next/server/app/_not-found/page.js",
+    "apps/web/.next/server/app/_not-found/page.js.map",
+    "apps/web/.next/server/app/_not-found/page.js.nft.json",
+    "apps/web/.next/server/app/_not-found/page_client-reference-manifest.js",
+    "apps/web/.next/server/app/_not-found.html",
+    "apps/web/.next/server/app/_not-found.meta",
+    "apps/web/.next/server/app/_not-found.rsc",
+    "apps/web/.next/server/app/_not-found.segments",
+    "apps/web/.next/server/app/_not-found.segments/_full.segment.rsc",
+    "apps/web/.next/server/app/_not-found.segments/_not-found",
+    "apps/web/.next/server/app/_not-found.segments/_not-found/__PAGE__.segment.rsc",
+    "apps/web/.next/server/app/_not-found.segments/_tree.segment.rsc",
+    "apps/web/.next/server/app/favicon.ico",
+    "apps/web/.next/server/app/favicon.ico/route",
+    "apps/web/.next/server/app/favicon.ico/route/app-paths-manifest.json",
+    "apps/web/.next/server/app/favicon.ico/route/build-manifest.json",
+    "apps/web/.next/server/app/favicon.ico/route.js",
+    "apps/web/.next/server/app/favicon.ico/route.js.map",
+    "apps/web/.next/server/app/favicon.ico/route.js.nft.json",
+    "apps/web/.next/server/app/favicon.ico.body",
+    "apps/web/.next/server/app/favicon.ico.meta",
+    "apps/web/.next/server/app/index.html",
+    "apps/web/.next/server/app/index.meta",
+    "apps/web/.next/server/app/index.rsc",
+    "apps/web/.next/server/app/index.segments",
+    "apps/web/.next/server/app/index.segments/__PAGE__.segment.rsc",
+    "apps/web/.next/server/app/index.segments/_full.segment.rsc",
+    "apps/web/.next/server/app/index.segments/_tree.segment.rsc",
+    "apps/web/.next/server/app/page",
+    "apps/web/.next/server/app/page/app-paths-manifest.json",
+    "apps/web/.next/server/app/page/build-manifest.json",
+    "apps/web/.next/server/app/page/next-font-manifest.json",
+    "apps/web/.next/server/app/page/react-loadable-manifest.json",
+    "apps/web/.next/server/app/page/server-reference-manifest.json",
+    "apps/web/.next/server/app/page.js",
+    "apps/web/.next/server/app/page.js.map",
+    "apps/web/.next/server/app/page.js.nft.json",
+    "apps/web/.next/server/app/page_client-reference-manifest.js",
+    "apps/web/.next/server/app-paths-manifest.json",
+    "apps/web/.next/server/chunks",
+    "apps/web/.next/server/chunks/[externals]__0l8ei7u._.js",
+    "apps/web/.next/server/chunks/[externals]__0l8ei7u._.js.map",
+    "apps/web/.next/server/chunks/[root-of-the-server]__1do59_p._.js",
+    "apps/web/.next/server/chunks/[root-of-the-server]__1do59_p._.js.map",
+    "apps/web/.next/server/chunks/[turbopack]_runtime.js",
+    "apps/web/.next/server/chunks/[turbopack]_runtime.js.map",
+    "apps/web/.next/server/chunks/apps_web__next-internal_server_app_favicon_ico_route_actions_0u51f7q.js",
+    "apps/web/.next/server/chunks/apps_web__next-internal_server_app_favicon_ico_route_actions_0u51f7q.js.map",
+    "apps/web/.next/server/chunks/ssr",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0_jv9k9._.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0_jv9k9._.js.map",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0fr65m3._.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_0fr65m3._.js.map",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_1g2h9xq._.js.map",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_forbidden_0jl5imb.js.map",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1ek1k3m.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_global-error_1ek1k3m.js.map",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js",
+    "apps/web/.next/server/chunks/ssr/0ey0_next_dist_client_components_builtin_unauthorized_1lkru8v.js.map",
+    "apps/web/.next/server/chunks/ssr/0zix_@swc_helpers_cjs__interop_require_default_cjs_0it8fp5._.js",
+    "apps/web/.next/server/chunks/ssr/0zix_@swc_helpers_cjs__interop_require_default_cjs_0it8fp5._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__015p_t0._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__015p_t0._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0a798uw._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0a798uw._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0bjen-a._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0bjen-a._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0tz7grj._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0tz7grj._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0vjgj5s._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__0vjgj5s._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1e4v_iy._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1e4v_iy._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1klll3t._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1klll3t._.js.map",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1q9jeo1._.js",
+    "apps/web/.next/server/chunks/ssr/[root-of-the-server]__1q9jeo1._.js.map",
+    "apps/web/.next/server/chunks/ssr/[turbopack]_runtime.js",
+    "apps/web/.next/server/chunks/ssr/[turbopack]_runtime.js.map",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__global-error_page_actions_1vxuwj7.js",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__global-error_page_actions_1vxuwj7.js.map",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__not-found_page_actions_0iqyci7.js",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app__not-found_page_actions_0iqyci7.js.map",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js",
+    "apps/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_page_actions_1agtzgh.js.map",
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js",
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_0-g0boq._.js.map",
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_02elhpm._.js",
+    "apps/web/.next/server/chunks/ssr/node_modules__pnpm_02elhpm._.js.map",
+    "apps/web/.next/server/functions-config-manifest.json",
+    "apps/web/.next/server/interception-route-rewrite-manifest.js",
+    "apps/web/.next/server/middleware-build-manifest.js",
+    "apps/web/.next/server/middleware-manifest.json",
+    "apps/web/.next/server/next-font-manifest.js",
+    "apps/web/.next/server/next-font-manifest.json",
+    "apps/web/.next/server/pages",
+    "apps/web/.next/server/pages/404.html",
+    "apps/web/.next/server/pages/500.html",
+    "apps/web/.next/server/pages-manifest.json",
+    "apps/web/.next/server/prefetch-hints.json",
+    "apps/web/.next/server/server-reference-manifest.js",
+    "apps/web/.next/server/server-reference-manifest.json",
+    "apps/web/.next/static",
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw",
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_buildManifest.js",
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_clientMiddlewareManifest.js",
+    "apps/web/.next/static/9WDVUS9SeXASdvFCNP1nw/_ssgManifest.js",
+    "apps/web/.next/static/chunks",
+    "apps/web/.next/static/chunks/0cz1d0mv5g_q7.js",
+    "apps/web/.next/static/chunks/1013eeqfcvi8h.css",
+    "apps/web/.next/static/chunks/39gaygug5lv_6.js",
+    "apps/web/.next/static/chunks/3dv5l8w2qdohm.js",
+    "apps/web/.next/static/chunks/3koceji3k3zuu.js",
+    "apps/web/.next/static/chunks/3ofc5ephzpd5n.js",
+    "apps/web/.next/static/chunks/3uw0tpgwzq8f_.js",
+    "apps/web/.next/static/chunks/turbopack-41ki4nszvxvsg.js",
+    "apps/web/.next/static/media",
+    "apps/web/.next/static/media/4fa387ec64143e14-s.2tuy5pz7dlieh.woff2",
+    "apps/web/.next/static/media/53b9e256198e5412-s.390ncx5urfkfu.woff2",
+    "apps/web/.next/static/media/5ce348bf30bf5439-s.31988l_ccedte.woff2",
+    "apps/web/.next/static/media/6306c77e7c8268e4-s.2dbetqa9o8jxf.woff2",
+    "apps/web/.next/static/media/7178b3e590c64307-s.21jp631_3pja2.woff2",
+    "apps/web/.next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+    "apps/web/.next/static/media/7d817b4c03b0c5f1-s.1uyisp29ctx0d.woff2",
+    "apps/web/.next/static/media/8a480f0b521d4e75-s.1qq4vpdcun5oj.woff2",
+    "apps/web/.next/static/media/bbc41e54d2fcbd21-s.1rgnod-3esatf.woff2",
+    "apps/web/.next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+    "apps/web/.next/static/media/favicon.2vob68tjqpejf.ico",
+    "apps/web/.next/static/media/fef07dbb0973bf53-s.3p2_lha1f2xer.woff2",
+    "apps/web/.next/trace",
+    "apps/web/.next/trace-build",
+    "apps/web/.next/turbopack",
+    "apps/web/.next/types",
+    "apps/web/.next/types/cache-life.d.ts",
+    "apps/web/.next/types/root-params.d.ts",
+    "apps/web/.next/types/routes.d.ts",
+    "apps/web/.next/types/validator.ts",
+    "apps/web/.turbo/turbo-build.log"
+  ]
+}
