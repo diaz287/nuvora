@@ -121,9 +121,13 @@ export class OrganizationsService {
 
     return {
       success: true,
+      message: 'Organization retrieved successfully',
       data: {
-        ...membership.organization,
-        role: membership.role,
+        organization: membership.organization,
+        membership: {
+          role: membership.role,
+          joinedAt: membership.joinedAt,
+        },
       },
     };
   }
@@ -147,6 +151,19 @@ export class OrganizationsService {
     const organization = await this.prisma.organization.update({
       where: { id: activeOrgId },
       data: { ...dto },
+    });
+
+    await this.prisma.activity.create({
+      data: {
+        userId,
+        organizationId: activeOrgId,
+        type: ActivityType.UPDATE_ORGANIZATION,
+        entityType: 'Organization',
+        entityId: activeOrgId,
+        metadata: {
+          changedFields: Object.keys(dto),
+        },
+      },
     });
 
     return {

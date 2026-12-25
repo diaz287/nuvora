@@ -19,6 +19,13 @@ describe('DashboardController (e2e)', () => {
   let foreignToken: string;
   let noContextToken: string; // Token baru untuk pengujian spesifik
 
+  const testEmails = [
+    'dashboard-owner@nuvora.com',
+    'stranger@nuvora.com',
+    'nocontext@nuvora.com',
+  ];
+  const testOrgSlug = 'owner-org';
+
   beforeAll(async () => {
     const moduleFixture: TestingModule = await Test.createTestingModule({
       imports: [AppModule],
@@ -32,14 +39,21 @@ describe('DashboardController (e2e)', () => {
     prisma = app.get<PrismaService>(PrismaService);
     jwtService = app.get<JwtService>(JwtService);
 
-    // Pembersihan DB Awal (Sesuaikan nama model relasi jika Anda menggunakan 'membership')
-    await prisma.membership.deleteMany();
-    await prisma.organization.deleteMany();
-    await prisma.user.deleteMany();
+    // Pembersihan scoped hanya untuk data milik test ini
+    await prisma.membership.deleteMany({
+      where: {
+        OR: [
+          { user: { email: { in: testEmails } } },
+          { organization: { slug: testOrgSlug } },
+        ],
+      },
+    });
+    await prisma.organization.deleteMany({ where: { slug: testOrgSlug } });
+    await prisma.user.deleteMany({ where: { email: { in: testEmails } } });
 
     // Setup Org
     const org = await prisma.organization.create({
-      data: { name: 'Owner Org', slug: 'owner-org' },
+      data: { name: 'Owner Org', slug: testOrgSlug },
     });
 
     // 2. Setup Pengguna Utama (Pastikan activeOrganizationId diset di DB)
@@ -99,10 +113,16 @@ describe('DashboardController (e2e)', () => {
   });
 
   afterAll(async () => {
-    await prisma.membership.deleteMany();
-    await prisma.organization.deleteMany();
-    await prisma.user.deleteMany();
-    await prisma.$disconnect();
+    await prisma.membership.deleteMany({
+      where: {
+        OR: [
+          { user: { email: { in: testEmails } } },
+          { organization: { slug: testOrgSlug } },
+        ],
+      },
+    });
+    await prisma.organization.deleteMany({ where: { slug: testOrgSlug } });
+    await prisma.user.deleteMany({ where: { email: { in: testEmails } } });
     await app.close();
   });
 

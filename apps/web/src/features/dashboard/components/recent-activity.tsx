@@ -1,5 +1,6 @@
 import { User, Activity } from "lucide-react";
 import Image from "next/image";
+import { EmptyState } from "@/components/ui/empty-state";
 import type { DashboardData } from "../types/dashboard";
 
 interface RecentActivityProps {
@@ -14,10 +15,12 @@ export function RecentActivity({ activities }: RecentActivityProps) {
       </h3>
 
       {activities.length === 0 ? (
-        <div className="flex flex-col items-center justify-center py-10 text-center">
-          <Activity className="mb-2 text-gray-300" size={32} />
-          <p className="text-sm text-gray-500">No recent activity</p>
-        </div>
+        <EmptyState
+          icon={Activity}
+          title="No recent activity"
+          description="Your latest workspace activity will appear here."
+          className="py-10"
+        />
       ) : (
         <div className="flex flex-col gap-6">
           {activities.map((activity) => (

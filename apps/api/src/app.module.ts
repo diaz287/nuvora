@@ -6,17 +6,23 @@ import { DatabaseModule } from './database/database.module';
 import { AuthModule } from './modules/auth/auth.module';
 import { DashboardModule } from './modules/dashboard/dashboard.module';
 import { OrganizationsModule } from './modules/organizations/organizations.module';
+import { ProfileModule } from './modules/profile/profile.module';
+import { CrmModule } from './modules/crm/crm.module';
+import { InventoryModule } from './modules/inventory/inventory.module';
 
 @Module({
   imports: [
-    DatabaseModule,
     ConfigModule.forRoot({
       isGlobal: true,
       envFilePath: '../../.env',
     }),
+    DatabaseModule,
     AuthModule,
     DashboardModule,
     OrganizationsModule,
+    ProfileModule,
+    CrmModule,
+    InventoryModule,
   ],
   controllers: [AppController],
   providers: [AppService],

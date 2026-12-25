@@ -37,7 +37,7 @@ export class OrganizationsController {
   @Get('current')
   async getCurrent(
     @CurrentUser('id') userId: string,
-    @CurrentUser('activeOrganizationId') activeOrgId: string | null,
+    @CurrentOrganization('id') activeOrgId: string,
   ): Promise<ApiResponse> {
     return this.organizationsService.getCurrent(userId, activeOrgId);
   }

@@ -35,6 +35,9 @@ describe('OrganizationsController (e2e)', () => {
   let userId!: string;
   let targetOrganizationId: string;
 
+  const testEmail = 'qa@nuvora.id';
+  const testOrgSlug = 'nuvora-qa-studio';
+
   beforeAll(async () => {
     const moduleFixture: TestingModule = await Test.createTestingModule({
       imports: [AppModule],
@@ -46,13 +49,31 @@ describe('OrganizationsController (e2e)', () => {
     jwtService = app.get(JwtService);
     await app.init();
 
-    // Setup: Bersihkan DB dan buat User & Token untuk test
-    await prisma.user.deleteMany();
-    await prisma.organization.deleteMany();
+    // Setup: Bersihkan hanya data milik test ini
+    await prisma.activity.deleteMany({
+      where: {
+        OR: [
+          { user: { email: testEmail } },
+          { organization: { slug: { startsWith: testOrgSlug } } },
+        ],
+      },
+    });
+    await prisma.membership.deleteMany({
+      where: {
+        OR: [
+          { user: { email: testEmail } },
+          { organization: { slug: { startsWith: testOrgSlug } } },
+        ],
+      },
+    });
+    await prisma.organization.deleteMany({
+      where: { slug: { startsWith: testOrgSlug } },
+    });
+    await prisma.user.deleteMany({ where: { email: testEmail } });
 
     const testUser = await prisma.user.create({
       data: {
-        email: 'qa@nuvora.id',
+        email: testEmail,
         name: 'QA Tester',
         passwordHash: 'dummy-hashed-password',
       },
@@ -73,7 +94,30 @@ describe('OrganizationsController (e2e)', () => {
   });
 
   afterAll(async () => {
-    await prisma.$disconnect();
+    await prisma.activity.deleteMany({
+      where: {
+        OR: [
+          ...(userId ? [{ userId }] : []),
+          ...(targetOrganizationId
+            ? [{ organizationId: targetOrganizationId }]
+            : []),
+        ],
+      },
+    });
+    await prisma.membership.deleteMany({
+      where: {
+        OR: [
+          ...(userId ? [{ userId }] : []),
+          ...(targetOrganizationId
+            ? [{ organizationId: targetOrganizationId }]
+            : []),
+        ],
+      },
+    });
+    await prisma.user.deleteMany({ where: { email: testEmail } });
+    await prisma.organization.deleteMany({
+      where: { slug: { startsWith: testOrgSlug } },
+    });
     await app.close();
   });
 
