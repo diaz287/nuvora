@@ -12,6 +12,10 @@ import { StockBalanceService } from './stock/stock-balance.service';
 import { StockController } from './stock/stock.controller';
 import { MovementsController } from './movements/movements.controller';
 import { MovementsService } from './movements/movements.service';
+import { ReconciliationController } from './reconciliation/reconciliation.controller';
+import { ReconciliationService } from './reconciliation/reconciliation.service';
+import { TransfersController } from './transfers/transfers.controller';
+import { TransfersService } from './transfers/transfers.service';
 
 @Module({
   controllers: [
@@ -20,6 +24,8 @@ import { MovementsService } from './movements/movements.service';
     ProductsController,
     StockController,
     MovementsController,
+    ReconciliationController,
+    TransfersController,
   ],
   providers: [
     CategoriesService,
@@ -30,6 +36,8 @@ import { MovementsService } from './movements/movements.service';
     StockOperationsService,
     StockBalanceService,
     MovementsService,
+    ReconciliationService,
+    TransfersService,
   ],
   exports: [
     CategoriesService,
@@ -40,6 +48,8 @@ import { MovementsService } from './movements/movements.service';
     StockOperationsService,
     StockBalanceService,
     MovementsService,
+    ReconciliationService,
+    TransfersService,
   ],
 })
 export class InventoryModule {}
