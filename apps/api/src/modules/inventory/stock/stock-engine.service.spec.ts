@@ -36,6 +36,7 @@ describe('StockEngineService', () => {
     },
     stockMovement: {
       create: jest.fn(),
+      findFirst: jest.fn(),
     },
     inventoryIdempotencyKey: {
       findUnique: jest.fn(),
@@ -428,5 +429,48 @@ describe('StockEngineService', () => {
     });
 
     expect(lockedOrder).toEqual(['wh-a:var-1', 'wh-a:var-2', 'wh-b:var-2']);
+  });
+
+  it('rejects duplicate OPENING movement for the same warehouse and variant', async () => {
+    mockTx.membership.findUnique.mockResolvedValue({ id: 'mem-1' });
+    mockTx.warehouse.findMany.mockResolvedValue([
+      { id: 'wh-1', name: 'Main', status: WarehouseStatus.ACTIVE },
+    ]);
+    mockTx.productVariant.findMany.mockResolvedValue([
+      {
+        id: 'var-1',
+        sku: 'SKU-1',
+        status: ProductVariantStatus.ACTIVE,
+        product: { status: ProductStatus.ACTIVE, deletedAt: null },
+      },
+    ]);
+    mockTx.$executeRaw.mockResolvedValue(1);
+    mockTx.$queryRaw.mockResolvedValue([
+      {
+        id: 'bal-1',
+        warehouseId: 'wh-1',
+        variantId: 'var-1',
+        onHand: new Prisma.Decimal('10.000'),
+      },
+    ]);
+    mockTx.stockMovement.findFirst.mockResolvedValue({ id: 'mov-existing' });
+
+    await expect(
+      service.applyMovements({
+        organizationId: 'org-1',
+        createdById: 'user-1',
+        operationType: 'OPENING',
+        movements: [
+          {
+            warehouseId: 'wh-1',
+            variantId: 'var-1',
+            type: StockMovementType.OPENING,
+            quantity: '5.000',
+          },
+        ],
+      }),
+    ).rejects.toThrow(ConflictException);
+
+    expect(mockTx.stockMovement.create).not.toHaveBeenCalled();
   });
 });

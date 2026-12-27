@@ -7,15 +7,25 @@ import { ProductsController } from './products/products.controller';
 import { ProductsService } from './products/products.service';
 import { StockEngineService } from './stock/stock-engine.service';
 import { StockIdempotencyService } from './stock/stock-idempotency.service';
+import { StockOperationsService } from './stock/stock-operations.service';
+import { StockBalanceService } from './stock/stock-balance.service';
+import { StockController } from './stock/stock.controller';
 
 @Module({
-  controllers: [CategoriesController, WarehousesController, ProductsController],
+  controllers: [
+    CategoriesController,
+    WarehousesController,
+    ProductsController,
+    StockController,
+  ],
   providers: [
     CategoriesService,
     WarehousesService,
     ProductsService,
     StockIdempotencyService,
     StockEngineService,
+    StockOperationsService,
+    StockBalanceService,
   ],
   exports: [
     CategoriesService,
@@ -23,6 +33,8 @@ import { StockIdempotencyService } from './stock/stock-idempotency.service';
     ProductsService,
     StockIdempotencyService,
     StockEngineService,
+    StockOperationsService,
+    StockBalanceService,
   ],
 })
 export class InventoryModule {}

@@ -8,6 +8,7 @@ import {
   Prisma,
   ProductStatus,
   ProductVariantStatus,
+  StockMovementType,
   WarehouseStatus,
 } from '@prisma/client';
 import { randomUUID } from 'crypto';
@@ -315,6 +316,7 @@ export class StockEngineService {
 
       const createdMovements: AppliedMovementSummary[] = [];
       const touchedBalanceKeys = new Set<string>();
+      const seenOpeningKeys = new Set<string>();
 
       for (const { movement, delta } of prepared) {
         const mapKey = makeBalanceMapKey(
@@ -326,6 +328,32 @@ export class StockEngineService {
           throw new ConflictException(
             'Locked stock balance state missing during mutation',
           );
+        }
+
+        if (movement.type === StockMovementType.OPENING) {
+          if (seenOpeningKeys.has(mapKey)) {
+            throw new ConflictException(
+              'Opening stock has already been recorded for this warehouse and variant. Use stock adjustment instead.',
+            );
+          }
+
+          const existingOpening = await tx.stockMovement.findFirst({
+            where: {
+              organizationId: params.organizationId,
+              warehouseId: movement.warehouseId,
+              variantId: movement.variantId,
+              type: StockMovementType.OPENING,
+            },
+            select: { id: true },
+          });
+
+          if (existingOpening) {
+            throw new ConflictException(
+              'Opening stock has already been recorded for this warehouse and variant. Use stock adjustment instead.',
+            );
+          }
+
+          seenOpeningKeys.add(mapKey);
         }
 
         const balanceBefore = current.onHand;
