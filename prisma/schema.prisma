@@ -121,6 +121,7 @@ model Organization {
   stockBalances   StockBalance[]
   stockMovements  StockMovement[]
   stockTransfers  StockTransfer[]
+  idempotencyKeys InventoryIdempotencyKey[]
 
   @@index([status])
   @@index([createdAt])
@@ -531,4 +532,20 @@ model StockMovement {
   @@index([organizationId, type, createdAt])
   @@index([transferItemId])
   @@map("stock_movements")
+}
+
+model InventoryIdempotencyKey {
+  id              String   @id @default(uuid())
+  organizationId  String
+  key             String   @db.VarChar(255)
+  requestHash     String   @db.VarChar(64)
+  operationType   String   @db.VarChar(50)
+  responsePayload Json?
+  createdAt       DateTime @default(now())
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Restrict)
+
+  @@unique([organizationId, key])
+  @@index([organizationId, createdAt])
+  @@map("inventory_idempotency_keys")
 }
