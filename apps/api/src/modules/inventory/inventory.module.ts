@@ -16,6 +16,8 @@ import { ReconciliationController } from './reconciliation/reconciliation.contro
 import { ReconciliationService } from './reconciliation/reconciliation.service';
 import { TransfersController } from './transfers/transfers.controller';
 import { TransfersService } from './transfers/transfers.service';
+import { OverviewController } from './overview/overview.controller';
+import { OverviewService } from './overview/overview.service';
 
 @Module({
   controllers: [
@@ -26,6 +28,7 @@ import { TransfersService } from './transfers/transfers.service';
     MovementsController,
     ReconciliationController,
     TransfersController,
+    OverviewController,
   ],
   providers: [
     CategoriesService,
@@ -38,6 +41,7 @@ import { TransfersService } from './transfers/transfers.service';
     MovementsService,
     ReconciliationService,
     TransfersService,
+    OverviewService,
   ],
   exports: [
     CategoriesService,
@@ -50,6 +54,7 @@ import { TransfersService } from './transfers/transfers.service';
     MovementsService,
     ReconciliationService,
     TransfersService,
+    OverviewService,
   ],
 })
 export class InventoryModule {}
