@@ -146,18 +146,30 @@ export async function apiRequest<T>(
 }
 
 export const api = {
-  get: <T>(path: string) => apiRequest<T>(path, { method: "GET" }),
-  post: <T>(path: string, payload?: unknown) =>
+  get: <T>(path: string, options?: Pick<RequestInit, "headers">) =>
+    apiRequest<T>(path, { method: "GET", ...options }),
+  post: <T>(
+    path: string,
+    payload?: unknown,
+    options?: Pick<RequestInit, "headers">,
+  ) =>
     apiRequest<T>(path, {
       method: "POST",
       body: payload !== undefined ? JSON.stringify(payload) : undefined,
+      ...options,
     }),
-  patch: <T>(path: string, payload?: unknown) =>
+  patch: <T>(
+    path: string,
+    payload?: unknown,
+    options?: Pick<RequestInit, "headers">,
+  ) =>
     apiRequest<T>(path, {
       method: "PATCH",
       body: payload !== undefined ? JSON.stringify(payload) : undefined,
+      ...options,
     }),
-  delete: <T>(path: string) => apiRequest<T>(path, { method: "DELETE" }),
+  delete: <T>(path: string, options?: Pick<RequestInit, "headers">) =>
+    apiRequest<T>(path, { method: "DELETE", ...options }),
 };
 
 export { ApiClientError, isApiClientError };

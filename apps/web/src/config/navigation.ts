@@ -39,7 +39,6 @@ export const navigation = [
         label: "Inventory",
         href: "/inventory",
         icon: Package,
-        comingSoon: true,
       },
       {
         label: "Finance",

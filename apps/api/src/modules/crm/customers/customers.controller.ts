@@ -24,7 +24,7 @@ import { CustomerQueryDto } from './dto/customer-query.dto';
 @Controller('customers')
 @UseGuards(AccessTokenGuard, OrganizationContextGuard)
 export class CustomersController {
-  constructor(private readonly customersService: CustomersService) {}
+  constructor(private readonly customersService: CustomersService) { }
 
   @Post()
   async create(
