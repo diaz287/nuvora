@@ -12,9 +12,9 @@ interface InventoryNavItem {
 
 const INVENTORY_NAV_ITEMS: InventoryNavItem[] = [
   { label: "Overview", href: "/inventory", exact: true },
-  { label: "Products", href: "/inventory/products", comingSoon: true },
-  { label: "Categories", href: "/inventory/categories", comingSoon: true },
-  { label: "Warehouses", href: "/inventory/warehouses", comingSoon: true },
+  { label: "Products", href: "/inventory/products" },
+  { label: "Categories", href: "/inventory/categories" },
+  { label: "Warehouses", href: "/inventory/warehouses" },
   { label: "Stock", href: "/inventory/stock", comingSoon: true },
   { label: "Transfers", href: "/inventory/transfers", comingSoon: true },
   { label: "Movements", href: "/inventory/movements", comingSoon: true },

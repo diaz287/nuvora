@@ -26,10 +26,14 @@ export const inventoryKeys = {
   categories: () => [...inventoryKeys.all, "categories"] as const,
   categoryList: (params: CategoryQueryParams = {}) =>
     [...inventoryKeys.categories(), "list", params] as const,
+  categoryDetail: (categoryId: string) =>
+    [...inventoryKeys.categories(), "detail", categoryId] as const,
 
   warehouses: () => [...inventoryKeys.all, "warehouses"] as const,
   warehouseList: (params: WarehouseQueryParams = {}) =>
     [...inventoryKeys.warehouses(), "list", params] as const,
+  warehouseDetail: (warehouseId: string) =>
+    [...inventoryKeys.warehouses(), "detail", warehouseId] as const,
 
   products: () => [...inventoryKeys.all, "products"] as const,
   productList: (params: ProductQueryParams = {}) =>

@@ -135,6 +135,13 @@ export const inventoryApi = {
     return response.data;
   },
 
+  getCategory: async (categoryId: string): Promise<Category> => {
+    const response = await api.get<ApiResponse<{ category: Category }>>(
+      `/inventory/categories/${categoryId}`,
+    );
+    return response.data.category;
+  },
+
   createCategory: async (payload: CreateCategoryPayload): Promise<Category> => {
     const response = await api.post<ApiResponse<{ category: Category }>>(
       "/inventory/categories",
@@ -182,6 +189,13 @@ export const inventoryApi = {
       `/inventory/warehouses${query}`,
     );
     return response.data;
+  },
+
+  getWarehouse: async (warehouseId: string): Promise<Warehouse> => {
+    const response = await api.get<ApiResponse<{ warehouse: Warehouse }>>(
+      `/inventory/warehouses/${warehouseId}`,
+    );
+    return response.data.warehouse;
   },
 
   createWarehouse: async (

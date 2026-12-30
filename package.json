@@ -19,9 +19,9 @@
   },
   "devDependencies": {
     "dotenv": "^17.4.2",
-    "prettier": "latest",
+    "prettier": "3.9.6",
     "prisma": "^7.9.1",
-    "turbo": "latest"
+    "turbo": "2.10.12"
   },
   "packageManager": "pnpm@11.23.0",
   "dependencies": {

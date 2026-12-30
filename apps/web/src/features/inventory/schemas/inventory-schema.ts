@@ -70,6 +70,12 @@ export const productVariantFormSchema = z.object({
 
 export type ProductVariantFormValues = z.infer<typeof productVariantFormSchema>;
 
+export const variantFormSchema = productVariantFormSchema.extend({
+  status: z.enum(["ACTIVE", "ARCHIVED"]),
+});
+
+export type VariantFormValues = z.infer<typeof variantFormSchema>;
+
 export const createProductFormSchema = z
   .object({
     name: z
@@ -84,6 +90,7 @@ export const createProductFormSchema = z
       .min(1, "Base unit is required")
       .max(20, "Base unit must be at most 20 characters"),
     categoryId: z.string().uuid().or(z.literal("")).optional(),
+    status: z.enum(["ACTIVE", "ARCHIVED"]),
     variants: z
       .array(productVariantFormSchema)
       .min(1, "Product must have at least one variant"),
@@ -99,6 +106,7 @@ export const createProductFormSchema = z
     }
 
     const seenSkus = new Set<string>();
+    const seenBarcodes = new Set<string>();
     data.variants.forEach((v, idx) => {
       const normalized = v.sku.trim().toUpperCase();
       if (seenSkus.has(normalized)) {
@@ -109,6 +117,18 @@ export const createProductFormSchema = z
         });
       }
       seenSkus.add(normalized);
+
+      const barcode = v.barcode?.trim() ?? "";
+      if (barcode) {
+        if (seenBarcodes.has(barcode)) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            message: `Duplicate barcode "${barcode}" in form`,
+            path: ["variants", idx, "barcode"],
+          });
+        }
+        seenBarcodes.add(barcode);
+      }
     });
   });
 

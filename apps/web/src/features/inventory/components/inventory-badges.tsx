@@ -3,10 +3,12 @@ import {
   RECONCILIATION_STATUS_LABELS,
   STOCK_STATUS_LABELS,
   TRANSFER_STATUS_LABELS,
+  type ProductStatus,
   type ReconciliationStatus,
   type StockMovementType,
   type StockStatus,
   type StockTransferStatus,
+  type WarehouseStatus,
 } from "../types/inventory.types";
 
 const STOCK_STATUS_STYLES: Record<StockStatus, string> = {
@@ -82,6 +84,67 @@ export function MovementTypeBadge({ type }: { type: StockMovementType }) {
       className={`inline-flex items-center whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium ${MOVEMENT_TYPE_STYLES[type]}`}
     >
       {MOVEMENT_TYPE_LABELS[type]}
+    </span>
+  );
+}
+
+export function ProductStatusBadge({
+  status,
+  archived = false,
+}: {
+  status: ProductStatus;
+  archived?: boolean;
+}) {
+  const isArchived = archived || status === "ARCHIVED";
+  const styles = isArchived
+    ? "border-gray-200 bg-gray-100 text-gray-600"
+    : "border-emerald-200 bg-emerald-50 text-emerald-700";
+  return (
+    <span
+      className={`inline-flex items-center whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium ${styles}`}
+    >
+      {isArchived ? "Archived" : "Active"}
+    </span>
+  );
+}
+
+export function CategoryStatusBadge({ archived }: { archived: boolean }) {
+  const styles = archived
+    ? "border-gray-200 bg-gray-100 text-gray-600"
+    : "border-emerald-200 bg-emerald-50 text-emerald-700";
+  return (
+    <span
+      className={`inline-flex items-center whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium ${styles}`}
+    >
+      {archived ? "Archived" : "Active"}
+    </span>
+  );
+}
+
+export function WarehouseStatusBadge({
+  status,
+  archived = false,
+}: {
+  status: WarehouseStatus;
+  archived?: boolean;
+}) {
+  if (archived) {
+    return (
+      <span className="inline-flex items-center whitespace-nowrap rounded-full border border-gray-200 bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">
+        Archived
+      </span>
+    );
+  }
+
+  const isActive = status === "ACTIVE";
+  const styles = isActive
+    ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+    : "border-amber-200 bg-amber-50 text-amber-700";
+  return (
+    <span
+      className={`inline-flex items-center whitespace-nowrap rounded-full border px-2.5 py-0.5 text-xs font-medium ${styles}`}
+    >
+      {isActive ? "Active" : "Inactive"}
     </span>
   );
 }

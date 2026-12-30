@@ -51,7 +51,7 @@ export function ChartSkeleton() {
 
 export function TableSkeleton({ rows = 5 }: { rows?: number }) {
   return (
-    <div className="rounded-xl border p-4 space-y-3">
+    <div className="rounded-xl border p-4 space-y-3" aria-busy="true">
       <Skeleton className="h-9 w-full" />
       {Array.from({ length: rows }).map((_, idx) => (
         <Skeleton key={idx} className="h-12 w-full" />
